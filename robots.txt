@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.nextfrontierrealty.com/sitemap.xml
