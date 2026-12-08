@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/map",
+      "destination": "/property-search.html",
+      "permanent": true
+    }
+  ]
+}
